@@ -1,0 +1,6 @@
+.venv
+
+# Ignore all generated report folders inside hrmreports
+hrmreports/*
+
+!hrmreports/.gitkeep

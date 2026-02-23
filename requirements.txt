@@ -1,0 +1,6 @@
+pytest
+selenium
+dotenv
+requests
+pytest-html
+webdriver_manager
